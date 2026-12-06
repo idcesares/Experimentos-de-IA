@@ -10,6 +10,12 @@ Este é um repositório **vivo**: a lista é revisada periodicamente para tirar 
 
 ---
 
+## Comece com três experimentos
+
+1. **[Quick, Draw!](https://quickdraw.withgoogle.com/?locale=pt_BR)** — Desenhe um objeto duas vezes, mudando os detalhes. Compare o que o sistema reconhece em cada versão.
+2. **[Teachable Machine](https://teachablemachine.withgoogle.com/)** — Treine duas classes com fotos de dois objetos sobre a mesa. Teste de novo com iluminação ou fundo diferentes.
+3. **[Blob Opera](https://artsandculture.google.com/experiment/blob-opera)** — Monte uma frase musical e mude a vogal de uma das vozes. Ouça o que mudou no conjunto.
+
 ## Sumário
 
 - [💬 Chatbots & Assistentes de IA](#-chatbots--assistentes-de-ia)
