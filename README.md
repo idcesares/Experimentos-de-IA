@@ -284,6 +284,11 @@ Agente autônomo voltado para tarefas longas de múltiplas etapas — pesquisa, 
 
 [Manus](https://manus.im/)
 
+### Matlack
+Use o conector do Matlack em um assistente compatível para preparar, sem escrever código, um orçamento ou um pedido de assinatura de PDF. Para experimentar, peça um rascunho com dados fictícios e revise o resultado no Matlack. O envio exige confirmação humana. O Matlack tem opção gratuita para começar.
+
+[Matlack](https://matlack.io/pt-br)
+
 ---
 
 ## 🔎 Pesquisa & Conhecimento
